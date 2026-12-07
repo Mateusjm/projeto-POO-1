@@ -10,11 +10,11 @@ Projeto computacional desenvolvido para a disciplina de **Programação Orientad
 - `tests/test_cinema.py`: testes unitários automatizados com `unittest`.
 - `docs/relatorio.md`: relatório técnico e diagrama de classes.
 
+
 ## Como Executar o Projeto
 
 Na raiz do repositório, execute:
 
 ```bash
 python main.py
-
-
+```
